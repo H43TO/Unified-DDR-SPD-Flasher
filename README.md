@@ -34,7 +34,7 @@ from Hungary.
 | SPD Wizard | yes, with XMP 2.0 | yes, with XMP 3.0 and EXPO |
 | PMIC | no PMIC on DDR4 | yes |
 | Sideband: RCD, CKD, sensors, hub | - | yes |
-| Module sizes | SO-DIMM, UDIMM, RDIMM | SO-DIMM, UDIMM, RDIMM |
+| Module types | SO-DIMM, UDIMM, RDIMM | SO-DIMM, UDIMM, RDIMM, CUDIMM, CSODIMM, MRDIMM, HUDIMM |
 
 ## Boards
 
