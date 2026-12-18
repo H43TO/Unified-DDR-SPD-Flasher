@@ -25,6 +25,17 @@ from Hungary.
 - Every operation is also a command, with text, JSON or hex output and exit codes for
   scripts.
 
+## Supported memory
+
+| | DDR4 | DDR5 |
+| --- | :-: | :-: |
+| SPD read, write, verify | yes | yes |
+| SPD write protection | yes | yes |
+| SPD Wizard | yes, with XMP 2.0 | yes, with XMP 3.0 and EXPO |
+| PMIC | no PMIC on DDR4 | yes |
+| Sideband: RCD, CKD, sensors, hub | - | yes |
+| Module sizes | SO-DIMM, UDIMM, RDIMM | SO-DIMM, UDIMM, RDIMM |
+
 ## Boards
 
 | Board | Takes | Price |
